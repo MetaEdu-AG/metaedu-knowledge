@@ -2,6 +2,8 @@
 
 Edición inicial · 18 de diciembre de 2026
 
+[Consultar las fichas y el índice de fuentes de Olympia y GIG-OS](Fuentes.md)
+
 ## Cómo usar esta base en ChatGPT
 
 Para publicaciones sobre productos, buscá la ficha por nombre. Usá la fecha de la fuente para distinguir un ejemplo histórico de una oferta vigente. Si el pedido es un guion, entregá el guion listo para grabar. Cuando falte un dato comercial, usá un ejemplo documentado y evitá prometer resultados.
@@ -26,6 +28,6 @@ El inventario registró 31 elementos. Incluía doce variantes de orbes de video,
 
 **Historia siguiente.** Encuesta con las opciones “Cobre” y “Titanio”.
 
-## Alcance de esta edición
+## Actualizaciones
 
-La selección es manual. Incluye la ficha de Olympia y un ejemplo de comunicación. Los precios, las proyecciones de ingresos y las condiciones de programas comerciales quedan fuera de esta edición.
+Consultá primero [Fuentes.md](Fuentes.md) y la fecha de cada anuncio. La base es una selección de material para socios. Los artículos históricos no acreditan condiciones vigentes.
